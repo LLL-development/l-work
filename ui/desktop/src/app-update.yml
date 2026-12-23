@@ -1,0 +1,4 @@
+provider: github
+owner: LLL-development
+repo: lll-desk
+updaterCacheDirName: lll-desk-updater
