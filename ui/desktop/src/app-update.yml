@@ -1,0 +1,4 @@
+provider: github
+owner: LLL-development
+repo: l-work
+updaterCacheDirName: l-work-updater
